@@ -1,0 +1,65 @@
+{
+  "accuracy": 0.8,
+  "test_rows": 10,
+  "test_class_distribution": {
+    "Positive": 8,
+    "Neutral": 1,
+    "Negative": 1
+  },
+  "classification_report": {
+    "Negative": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 1.0
+    },
+    "Neutral": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 1.0
+    },
+    "Positive": {
+      "precision": 0.8,
+      "recall": 1.0,
+      "f1-score": 0.8888888888888888,
+      "support": 8.0
+    },
+    "accuracy": 0.8,
+    "macro avg": {
+      "precision": 0.26666666666666666,
+      "recall": 0.3333333333333333,
+      "f1-score": 0.2962962962962963,
+      "support": 10.0
+    },
+    "weighted avg": {
+      "precision": 0.64,
+      "recall": 0.8,
+      "f1-score": 0.711111111111111,
+      "support": 10.0
+    }
+  },
+  "confusion_matrix_labels": [
+    "Negative",
+    "Neutral",
+    "Positive"
+  ],
+  "confusion_matrix": [
+    [
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      0,
+      8
+    ]
+  ],
+  "note": "Observed 80% accuracy on only 10 holdout rows. Negative and Neutral each have only one test row, and the classifier failed to identify those rows in this split. This is not a reliable estimate of generalization."
+}

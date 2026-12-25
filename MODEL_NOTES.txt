@@ -1,0 +1,11 @@
+Model file: models/sentiment_model.json
+Training source: data/kalki_movie_reviews.csv
+Text column: Comments
+Rating column: Ratings
+Mapping: 1-4 Negative, 5-6 Neutral, 7-10 Positive
+Original rows: 5000
+Unique review texts after exact-duplicate removal: 25
+Final model training rows: 25
+Evaluation holdout: 10 unique reviews (1 Negative, 1 Neutral, 8 Positive)
+Holdout accuracy: 0.80
+Important: the model did not identify the single Negative and single Neutral holdout examples in this split. The data is too small and imbalanced to support a dependable generalization claim.
